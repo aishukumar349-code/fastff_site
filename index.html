@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAST ★ Free Fire Profile</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #000;
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    /* Neon Animated Background */
+    @keyframes neonBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(270deg, #ff0040, #00ffee, #ff7300, #00ff73);
+      background-size: 600% 600%;
+      animation: neonBG 12s ease infinite;
+      z-index: -1;
+    }
+
+    header {
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.7);
+      border-bottom: 2px solid #ff0040;
+      box-shadow: 0px 0px 20px #ff0040;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #fff;
+      text-shadow: 0px 0px 15px #ff0040;
+    }
+
+    /* Banner Background */
+    .banner {
+      height: 400px;
+      background: url("Screenshot_20250903-082349.jpg") no-repeat center center/cover;
+      border-bottom: 3px solid #ff0040;
+      box-shadow: 0px 0px 25px #ff0040;
+    }
+
+    .uid {
+      font-size: 1.3rem;
+      margin: 15px;
+      color: #00ffea;
+      text-shadow: 0px 0px 12px #00ffee;
+      font-weight: bold;
+    }
+
+    .form-container {
+      background: rgba(0,0,0,0.7);
+      padding: 20px;
+      margin: 20px auto;
+      width: 90%;
+      max-width: 400px;
+      border-radius: 15px;
+      box-shadow: 0px 0px 20px #00ffee;
+    }
+    .form-container h2 {
+      margin-bottom: 10px;
+      color: #ff0040;
+      text-shadow: 0px 0px 10px #ff0040;
+    }
+    .form-container input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      font-size: 1rem;
+    }
+    .form-container button {
+      background: #ff0040;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0px 0px 10px #ff0040;
+    }
+    .form-container button:hover {
+      background: #00ffee;
+      color: #000;
+      box-shadow: 0px 0px 15px #00ffee;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #ccc;
+      text-shadow: 0px 0px 5px #000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FAST ★ Free Fire Profile</h1>
+  </header>
+
+  <!-- Background Banner -->
+  <div class="banner"></div>
+
+  <!-- UID -->
+  <p class="uid">Free Fire UID: <strong>7506186903</strong></p>
+
+  <!-- Form -->
+  <div class="form-container">
+    <h2>Send Request</h2>
+    <input type="text" id="name" placeholder="Enter Your Name" required>
+    <input type="text" id="gameid" placeholder="Enter Your Game ID" required>
+    <button onclick="sendRequest()">Send Request</button>
+  </div>
+
+  <footer>
+    © 2025 FAST Free Fire | Gaming Profile
+  </footer>
+
+  <script>
+    function sendRequest() {
+      let name = document.getElementById("name").value;
+      let gameid = document.getElementById("gameid").value;
+
+      if(name === "" || gameid === "") {
+        alert("Please fill all fields!");
+        return;
+      }
+
+      let msg = `Hello FAST, I want to send a request.\n\nName: ${name}\nGame ID: ${gameid}`;
+      let url = `https://wa.me/917056775956?text=${encodeURIComponent(msg)}`;
+
+      window.open(url, "_blank");
+    }
+  </script>
+
+</body>
+</html>
